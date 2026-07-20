@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Mudasir · Full Stack MERN Developer</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Premium Full Stack MERN Developer portfolio of Muhammad Mudasir. React, Node.js, MongoDB, and scalable web apps. 1 year experience." />
+  <link rel="canonical" href="https://mudasir-dev.vercel.app/" />
+  <meta property="og:title" content="Muhammad Mudasir · Full Stack MERN Developer" />
+  <meta property="og:description" content="Modern, scalable, responsive web applications with MERN Stack. 1 year experience." />
+  <meta name="twitter:card" content="summary_large_image" />
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Muhammad Mudasir",
+      "jobTitle": "Full Stack MERN Developer",
+      "url": "https://mudasir-dev.vercel.app/",
+      "sameAs": ["https://github.com/mudasir-01", "https://www.linkedin.com/in/m-mudasir02"],
+      "description": "MERN Stack developer with 1 year experience, building responsive, SEO-friendly web applications."
+    }
+  </script>
+  
+  <!-- ===== EXTERNAL CSS ===== -->
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="progress-bar"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">M<span>.</span></div>
+     <!-- In the navbar -->
+<ul class="nav-links" id="navLinks">
+  <li><a href="#hero" class="active">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#skills">Skills</a></li>
+  <li><a href="#services">Services</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#experience">Experience</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#resume" id="resumeNavLink">Resume</a></li>
+</ul>
+      <div style="display:flex; gap:12px; align-items:center;">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">🚀 Available for hire</div>
+        <h1>Muhammad <span class="highlight">Mudasir</span></h1>
+        <div class="hero-typed" id="typedText">Full Stack MERN Developer</div>
+        <p class="hero-desc">
+          Building modern, scalable, responsive, and SEO-friendly web applications with the MERN Stack. 1 year of experience crafting digital solutions.
+        </p>
+       <!-- In Hero Section -->
+<div class="hero-actions">
+  <a href="#contact" class="btn ripple">Hire Me</a>
+  <a href="#projects" class="btn btn-outline ripple">View Projects</a>
+  <a href="#" id="downloadResumeBtn" class="btn btn-outline ripple">
+    <i class="fas fa-file-pdf"></i> Download Resume
+  </a>
+</div>
+        <div class="hero-social">
+          <a href="#" aria-label="github"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="fiverr"><i class="fas fa-briefcase"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">⌄</div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+      <p class="section-sub reveal">Full Stack MERN Developer with 1 year of experience, focused on clean code, performance, and client satisfaction.</p>
+      <div class="grid-2">
+        <div class="card reveal">
+          <p>✅ 1 Year Experience · Full Stack MERN · Frontend &amp; Backend · REST APIs · Clean Code · Responsive Design · Performance Optimization · SEO-Friendly · Client-Focused</p>
+        </div>
+        <div class="card reveal">
+          <p>💡 I build modern, fast, and scalable web apps using MongoDB, Express, React, and Node.js. Passionate about UI/UX and delivering value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+      <div class="grid-3">
+        <div class="card reveal"><div class="card-icon">🟦</div><h4>HTML5</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div></div>
+        <div class="card reveal"><div class="card-icon">🎨</div><h4>CSS3</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div></div>
+        <div class="card reveal"><div class="card-icon">⚡</div><h4>JavaScript (ES6+)</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="88"></div></div></div>
+        <div class="card reveal"><div class="card-icon">⚛️</div><h4>React.js</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div></div>
+        <div class="card reveal"><div class="card-icon">🟢</div><h4>Node.js</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div></div>
+        <div class="card reveal"><div class="card-icon">🚂</div><h4>Express.js</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="82"></div></div></div>
+        <div class="card reveal"><div class="card-icon">🍃</div><h4>MongoDB</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="78"></div></div></div>
+        <div class="card reveal"><div class="card-icon">🔐</div><h4>JWT Auth</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div></div>
+        <div class="card reveal"><div class="card-icon">📦</div><h4>REST APIs</h4><div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Services</span></h2>
+      <div class="grid-3">
+        <div class="card reveal"><h4>Full Stack MERN</h4><p>End-to-end web applications with MongoDB, Express, React, Node.js.</p></div>
+        <div class="card reveal"><h4>React.js Development</h4><p>Interactive, component-based UIs with state management.</p></div>
+        <div class="card reveal"><h4>Node.js &amp; REST APIs</h4><p>Secure, scalable backend APIs with JWT authentication.</p></div>
+        <div class="card reveal"><h4>Business &amp; Portfolio</h4><p>Professional websites for startups, agencies, and freelancers.</p></div>
+        <div class="card reveal"><h4>SEO &amp; Performance</h4><p>Optimized for speed, search engines, and Core Web Vitals.</p></div>
+        <div class="card reveal"><h4>Responsive Design</h4><p>Mobile-first, cross-browser compatible layouts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="grid-2">
+        <div class="card reveal">
+          <h4>🏠 Real Estate VA Website</h4>
+          <p>Professional responsive real estate virtual assistant site.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="project-links"><a href="https://real-estate-va.vercel.app/" target="_blank">🔗 Live</a></div>
+        </div>
+        <div class="card reveal">
+          <h4>💻 Tech Company Website</h4>
+          <p>Modern IT company website with animations and interactive UI.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="project-links"><a href="https://tech-compant-website.vercel.app/" target="_blank">🔗 Live</a></div>
+        </div>
+        <div class="card reveal">
+          <h4>📚 Student Task Manager (MERN)</h4>
+          <p>Full-stack app with JWT auth, CRUD, MongoDB, React.</p>
+          <div class="project-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span></div>
+          <div class="project-links"><a href="https://github.com/mudasir-01/mern-project" target="_blank">🐙 GitHub</a></div>
+        </div>
+        <div class="card reveal">
+          <h4>🍔 Food Delivery REST API</h4>
+          <p>Backend API for food delivery with Node, Express, MongoDB.</p>
+          <div class="project-tags"><span>Node</span><span>Express</span><span>MongoDB</span><span>REST</span></div>
+          <div class="project-links"><a href="https://github.com/mudasir-01/food-delivery" target="_blank">🐙 GitHub</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="card reveal">
+        <h3>Full Stack MERN Developer · 1 Year</h3>
+        <ul class="exp-list">
+          <li>✓ Responsive Web Development</li>
+          <li>✓ Full Stack MERN Apps</li>
+          <li>✓ REST API Development</li>
+          <li>✓ MongoDB Design</li>
+          <li>✓ Authentication &amp; Auth</li>
+          <li>✓ Performance Optimization</li>
+          <li>✓ SEO-Friendly Code</li>
+          <li>✓ Clean &amp; Maintainable</li>
+          <li>✓ Mobile-First</li>
+          <li>✓ Modern UI/UX</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal">Testimonials</h2>
+      <div class="grid-3">
+        <div class="testimonial-card reveal">“Mudasir delivered a stunning portfolio site with great performance.”</div>
+        <div class="testimonial-card reveal">“Professional, fast, and very easy to work with. Highly recommend!”</div>
+        <div class="testimonial-card reveal">“The MERN app he built exceeded our expectations. Top quality.”</div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ===== CONTACT SECTION ===== -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title reveal">Let's <span class="gradient-text">Connect</span></h2>
+    <div class="grid-2">
+      <div class="card reveal">
+        <h4 style="margin-bottom: 8px;">📧 Email</h4>
+        <a href="mailto:muhammadmudasir5223@gmail.com" style="color: var(--text-secondary); font-size: 1rem;">
+          muhammadmudasir5223@gmail.com
+        </a>
+        
+        <h4 style="margin-top: 20px; margin-bottom: 8px;">🐙 GitHub</h4>
+        <a href="https://github.com/mudasir-01" target="_blank" style="color: var(--text-secondary); font-size: 1rem;">
+          github.com/mudasir-01
+        </a>
+        
+        <h4 style="margin-top: 20px; margin-bottom: 8px;">💼 LinkedIn</h4>
+        <a href="https://www.linkedin.com/in/m-mudasir02" target="_blank" style="color: var(--text-secondary); font-size: 1rem;">
+          https://www.linkedin.com/in/m-mudasir02
+        </a>
+        
+        <h4 style="margin-top: 20px; margin-bottom: 8px;">⭐ Fiverr</h4>
+        <a href="https://www.fiverr.com/s/0b7WXW2" target="_blank" style="color: var(--text-secondary); font-size: 1rem;">
+          https://www.fiverr.com/s/0b7WXW2
+        </a>
+        
+        <h4 style="margin-top: 20px; margin-bottom: 8px;">📄 Resume</h4>
+        <a href="#" id="downloadResumeBtn2" style="color: var(--accent-soft); font-size: 1rem; font-weight: 500;">
+          <i class="fas fa-file-pdf"></i> Download Resume
+        </a>
+      </div>
+      <div class="card reveal">
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Full Name" id="name" required />
+          <input type="email" placeholder="Email Address" id="email" required />
+          <textarea rows="4" placeholder="Your Message" id="message" required></textarea>
+          <button type="submit" class="btn ripple" style="width:100%;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="logo">M<span>.</span></div>
+      <p class="footer-tagline">Full Stack MERN Developer</p>
+    </div>
+    <div class="footer-links">
+      <a href="#hero">Home</a> · 
+      <a href="#about">About</a> · 
+      <a href="#projects">Projects</a> · 
+      <a href="#contact">Contact</a> · 
+      <a href="#" id="downloadResumeFooter">Resume</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://github.com/mudasir-01" target="_blank" aria-label="github">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/m-mudasir02" target="_blank" aria-label="linkedin">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://www.fiverr.com/s/0b7WXW2" target="_blank" aria-label="fiverr">
+        <i class="fas fa-briefcase"></i>
+      </a>
+      <a href="mailto:muhammadmudasir5223@gmail.com" target="_blank" aria-label="email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+    <div class="footer-copy">© 2026 Mudasir · All rights reserved.</div>
+  </div>
+</footer>
+
+  <!-- ===== BACK TO TOP BUTTON ===== -->
+  <button id="back-top" aria-label="back to top">↑</button>
+
+  <!-- ===== EXTERNAL JAVASCRIPT ===== -->
+  <script src="js/script.js"></script>
+</body>
+</html>
